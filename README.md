@@ -8,9 +8,9 @@
 
 ⠀ ⠀This is **Saige**, call me <ins>Sai/Sae</ins> for short 
 
- I'm nonbinary and *strictly* go by <ins>they/them</ins> pronouns.
+ I'm nonbinary (femme-presenting) and go by <ins>she/they</ins> pronouns.
 
-𑣲⋆ ⠀Pansexual and taken, please respect that! 
+𑣲⋆ ⠀19 yrs old ◞ Pansexual and taken, please respect that! 
 
 Span/Fil ｡ English w a bit of tagalog 𓂃 ࣪ 
 > No I don't speak spanish...Pls don't slime me, I'm disconnected from my spanish side
